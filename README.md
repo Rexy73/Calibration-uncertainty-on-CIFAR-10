@@ -4,7 +4,7 @@
 **Author:** Reyen Lourdes
 **Notebook:** `project1_calibration.ipynb` (Google Colab, T4 GPU)
 **Reference paper:** Guo et al., *On Calibration of Modern Neural Networks*, ICML 2017
-**Reference paper link:** : https://arxiv.org/abs/1706.04599
+**Reference paper link:**  https://arxiv.org/abs/1706.04599
 
 ---
 
