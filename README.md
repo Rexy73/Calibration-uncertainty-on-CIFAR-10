@@ -2,9 +2,9 @@
 ### Calibration and uncertainty on CIFAR-10 with ResNet-18
 
 **Author:** Reyen Lourdes
-**Course:** 
 **Notebook:** `project1_calibration.ipynb` (Google Colab, T4 GPU)
 **Reference paper:** Guo et al., *On Calibration of Modern Neural Networks*, ICML 2017
+**Reference paper link:** : https://arxiv.org/abs/1706.04599
 
 ---
 
